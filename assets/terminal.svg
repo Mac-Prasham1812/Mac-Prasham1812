@@ -1,1 +1,40 @@
 
+<svg width="850" height="175" viewBox="0 0 850 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .mono { font: 500 13.5px 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .prompt { fill: #FF7043; font-weight: 700; }
+    .cmd { fill: #F0F6FC; }
+    .out { fill: #8B949E; }
+    .highlight { fill: #58A6FF; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes fadeIn1 { 0%, 10% { opacity: 0; } 15%, 100% { opacity: 1; } }
+    @keyframes fadeIn2 { 0%, 35% { opacity: 0; } 40%, 100% { opacity: 1; } }
+    @keyframes fadeIn3 { 0%, 60% { opacity: 0; } 65%, 100% { opacity: 1; } }
+    .line1 { animation: fadeIn1 8s infinite; }
+    .line2 { animation: fadeIn2 8s infinite; }
+    .line3 { animation: fadeIn3 8s infinite; }
+    .cursor { animation: blink 1s infinite; fill: #FF7043; }
+  </style>
+
+  <rect width="850" height="175" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <path d="M 0 10 Q 0 0 10 0 L 840 0 Q 850 0 850 10 L 850 32 L 0 32 Z" fill="#161B22"/>
+  <circle cx="20" cy="16" r="5" fill="#FF5F56"/>
+  <circle cx="38" cy="16" r="5" fill="#FFBD2E"/>
+  <circle cx="56" cy="16" r="5" fill="#27C93F"/>
+  <text x="425" y="20" text-anchor="middle" class="mono" style="font-size:11px; fill:#8B949E;">prasham@codexen: ~/workspace</text>
+
+  <g class="line1">
+    <text x="24" y="62" class="mono"><tspan class="prompt">❯</tspan> <tspan class="cmd">codexen --inspect-stack</tspan></text>
+    <text x="40" y="82" class="mono out">Android: <tspan class="highlight">Kotlin, Jetpack Compose, AccessibilityService</tspan>  |  Web: <tspan class="highlight">React, Node.js, MERN</tspan></text>
+  </g>
+
+  <g class="line2">
+    <text x="24" y="110" class="mono"><tspan class="prompt">❯</tspan> <tspan class="cmd">git status --active-builds</tspan></text>
+    <text x="40" y="130" class="mono out">● <tspan class="cmd">JobMatrix</tspan> (Active Dev)   ● <tspan class="cmd">ScreenWord Alert</tspan> (Production)   ● <tspan class="cmd">Video Downloader</tspan> (Active Dev)</text>
+  </g>
+
+  <g class="line3">
+    <text x="24" y="156" class="mono"><tspan class="prompt">❯</tspan> <tspan class="cmd">echo "Build Something Together. Build Best."</tspan></text>
+    <rect x="372" y="144" width="8" height="15" class="cursor"/>
+  </g>
+</svg>
