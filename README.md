@@ -1,4 +1,4 @@
-9```
+```
                                       ██████╗ ██████╗  █████╗ ███████╗██╗  ██╗ █████╗ ███╗   ███╗
                                       ██╔══██╗██╔══██╗██╔══██╗██╔════╝██║  ██║██╔══██╗████╗ ████║
                                       ██████╔╝██████╔╝███████║███████╗███████║███████║██╔████╔██║
@@ -9,7 +9,7 @@
 <p align="center"><b>Android Developer & Full Stack — CodeXen</b></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Building+Android+apps+with+Kotlin;Firebase+%2B+Firestore+backend+dev;Currently+building+JobMatrix" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FFFFFF¢er=true&vCenter=true&width=500&lines=Building+Android+apps+with+Kotlin;Firebase+%2B+Firestore+backend+dev;Currently+building+JobMatrix" />
 </p>
 
 ---
@@ -23,7 +23,7 @@ class Developer:
         self.brand    = "CodeXen"
         self.role     = "Android & Full Stack Developer | Freelancer"
         self.location = "India & Remote Work"
-        self.stack    = ["Kotlin", "Java", "Firebase", "React","Retrofit", "MERN", "Node.js"]
+        self.stack    = ["Kotlin", "Java", "Firebase", "React", "Retrofit", "MERN", "Node.js"]
         self.building = ["JobMatrix", "ScreenWord Alert", "Video Downloader"]
 
     def say_hi(self):
@@ -46,7 +46,7 @@ class Developer:
 | Project | Description | Stack | Status |
 |---|---|---|---|
 | **JobMatrix** | Full-stack job platform — Kotlin Android app + React admin panel | Kotlin, React, Firestore | 🟡 In Progress |
-| **Video Downloader** | Any Video Downloading App — Kotlin Android app , XML, JSINJECTION | Kotlin| 🟡 In Progress |
+| **Video Downloader** | Any Video Downloading App — Kotlin Android app, XML, JSINJECTION | Kotlin | 🟡 In Progress |
 | **ScreenWord Alert** | Offline accessibility-service keyword monitor for Android | Kotlin, AccessibilityService | 🟢 Completed |
 
 ---
@@ -87,8 +87,6 @@ class Developer:
   </picture>
 </p>
 
-<p align="center"><i>"Build Something Togather"</i></p>
+<p align="center"><i>"Build Something Together"</i></p>
 
 <p align="center"><i>"Build Best"</i></p>
-
-
