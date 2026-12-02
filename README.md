@@ -1,92 +1,99 @@
-```
-                                      ██████╗ ██████╗  █████╗ ███████╗██╗  ██╗ █████╗ ███╗   ███╗
-                                      ██╔══██╗██╔══██╗██╔══██╗██╔════╝██║  ██║██╔══██╗████╗ ████║
-                                      ██████╔╝██████╔╝███████║███████╗███████║███████║██╔████╔██║
-                                      ██╔═══╝ ██╔══██╗██╔══██║╚════██║██╔══██║██╔══██║██║╚██╔╝██║
-                                      ██║     ██║  ██║██║  ██║███████║██║  ██║██║  ██║██║ ╚═╝ ██║
-                                      ╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝
-```
-<p align="center"><b>Android Developer & Full Stack — CodeXen</b></p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FFFFFF¢er=true&vCenter=true&width=500&lines=Building+Android+apps+with+Kotlin;Firebase+%2B+Firestore+backend+dev;Currently+building+JobMatrix" />
-</p>
+<br/>
 
----
+# PRASHAM MAKWANA
+**ANDROID & FULL-STACK ENGINEER  ·  FOUNDER AT CODEXEN**
 
-### `>>> who_am_i`
-```python
-class Developer:
-    def __init__(self):
-        self.name     = "Prasham Makwana"
-        self.username = "Mac-Prasham1812"
-        self.brand    = "CodeXen"
-        self.role     = "Android & Full Stack Developer | Freelancer"
-        self.location = "India & Remote Work"
-        self.stack    = ["Kotlin", "Java", "Firebase", "React", "Retrofit", "MERN", "Node.js"]
-        self.building = ["JobMatrix", "ScreenWord Alert", "Video Downloader"]
+<br/>
 
-    def say_hi(self):
-        print("Thanks for visiting my profile!")
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF¢er=true&vCenter=true&width=520&lines=Building+Android+apps+with+Kotlin;Firebase+%2B+Firestore+backend+dev;Full-stack+web+with+React+%26+Node.js;Currently+building+JobMatrix" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/prasham-makwana-06b050383"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+ 
+<a href="mailto:makwanaprasham547@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+ 
+<a href="https://github.com/Mac-Prasham1812"><img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+ 
+<img src="https://komarev.com/ghpvc/?username=Mac-Prasham1812&label=VIEWS&color=1F6FEB&style=for-the-badge" alt="Profile Views"/>
+
+<br/><br/>
+
+<kbd>Native Android</kbd>   <kbd>Jetpack Compose</kbd>   <kbd>MERN & React</kbd>   <kbd>Firebase Cloud</kbd>   <kbd>Real-Device QA</kbd>
+
+<br/>
+
+</div>
 
 ---
 
-### `>>> ls skills/`
-| Category | Stack |
-|---|---|
-| Android | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Jetpack](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) |
-| Backend & DB | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Firestore](https://img.shields.io/badge/Firestore-FFA000?style=flat-square&logo=firebase&logoColor=white) ![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) |
-| Web | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white) |
-| Tools | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white) |
+### `01 // PROFILE`
 
----
+```kotlin
+object PrashamMakwana {
+    const val BRAND    = "CodeXen"
+    const val ROLE     = "Android & Full-Stack Software Engineer"
+    const val LOCATION = "India  |  Available for Global Remote Work"
 
-### `>>> cat projects.json`
-| Project | Description | Stack | Status |
-|---|---|---|---|
-| **JobMatrix** | Full-stack job platform — Kotlin Android app + React admin panel | Kotlin, React, Firestore | 🟡 In Progress |
-| **Video Downloader** | Any Video Downloading App — Kotlin Android app, XML, JSINJECTION | Kotlin | 🟡 In Progress |
-| **ScreenWord Alert** | Offline accessibility-service keyword monitor for Android | Kotlin, AccessibilityService | 🟢 Completed |
+    val focusAreas = listOf(
+        "Native Android Applications (Kotlin, Java, Jetpack Compose)",
+        "Full-Stack Web Platforms (React, Node.js, MERN)",
+        "Cloud Architecture & Real-Device QA Testing"
+    )
 
----
-
-### `>>> github.stats`
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mac-Prasham1812&background=161B22&border=30363D&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=aaaaaa&border_radius=14" height="150"/>
-</p>
-
----
-
-### `>>> connect --now`
-```
-                                          ╔══════════════════════════════════════════════╗
-                                          ║                                              ║
-                                          ║  💬 Let's Build Something Amazing Together  ║
-                                          ║                                              ║
-                                          ║  Open to freelance Android/full-stack work,  ║
-                                          ║  collaborations, and new ideas               ║
-                                          ║                                              ║
-                                          ╚══════════════════════════════════════════════╝
+    val activeBuilds = listOf("JobMatrix", "ScreenWord Alert", "Video Downloader")
+}
 ```
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/%20prasham-makwana-06b050383"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:makwanaprasham547@gmail.com"><img src="https://img.shields.io/badge/Email-makwanaprasham547%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/Mac-Prasham1812"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
+- **Mobile Engineering:** Architecting responsive, battery-efficient Android applications using Kotlin, Jetpack Compose, XML, and system-level Accessibility APIs.
+- **Full-Stack Systems:** Building scalable web portals and RESTful APIs powered by React, Node.js, Firebase, and Cloud Firestore.
+- **Quality & Deployment:** End-to-end production deployment on cloud infrastructure backed by real-device user acceptance testing.
 
 ---
 
-### `>>> ./snake`
-<p align="center">
+### `02 // CORE STACK`
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Android** | ![Kotlin](https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=7F52FF) ![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-161B22?style=flat-square&logo=jetpackcompose&logoColor=4285F4) ![Android Studio](https://img.shields.io/badge/Android_Studio-161B22?style=flat-square&logo=androidstudio&logoColor=3DDC84) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Material UI](https://img.shields.io/badge/Material_UI-161B22?style=flat-square&logo=mui&logoColor=007FFF) |
+| **Backend & Cloud** | ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933) ![Firebase](https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=FFCA28) ![Firestore](https://img.shields.io/badge/Firestore-161B22?style=flat-square&logo=firebase&logoColor=FFA000) |
+| **Infrastructure** | ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF) ![Cloudinary](https://img.shields.io/badge/Cloudinary-161B22?style=flat-square&logo=cloudinary&logoColor=3448C5) |
+
+---
+
+### `03 // FEATURED WORK`
+
+| Project | Architecture & Scope | Stack | Stage |
+| :--- | :--- | :--- | :--- |
+| **[JobMatrix](https://github.com/Mac-Prasham1812)** | Multi-role recruitment platform pairing a native Android client with a React web admin portal | `Kotlin` `React` `Firestore` | `ACTIVE DEV` |
+| **[ScreenWord Alert](https://github.com/Mac-Prasham1812)** | Offline real-time keyword detection engine utilizing Android's AccessibilityService API | `Kotlin` `AccessibilityService` | `PRODUCTION` |
+| **[Video Downloader](https://github.com/Mac-Prasham1812)** | Android media extraction client engineered with custom WebView JavaScript injection | `Kotlin` `XML` `JS Injection` | `ACTIVE DEV` |
+
+---
+
+### `04 // LIVE METRICS & ACTIVITY`
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Mac-Prasham1812&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E&border_radius=8" height="155" alt="GitHub Contribution Streak"/>
+</div>
+
+<br/>
+
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mac-Prasham1812/Mac-Prasham1812/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mac-Prasham1812/Mac-Prasham1812/output/github-contribution-grid-snake.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/Mac-Prasham1812/Mac-Prasham1812/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Activity Animation" src="https://raw.githubusercontent.com/Mac-Prasham1812/Mac-Prasham1812/output/github-contribution-grid-snake.svg" />
   </picture>
-</p>
+</div>
 
-<p align="center"><i>"Build Something Together"</i></p>
+---
 
-<p align="center"><i>"Build Best"</i></p>
+<div align="center">
+
+<sub>**BUILD SOMETHING TOGETHER  ·  BUILD BEST**</sub>
+
+</div>
