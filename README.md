@@ -3,13 +3,16 @@
 <br/>
 
 # PRASHAM MAKWANA
-**ANDROID & FULL-STACK ENGINEER  ·  FOUNDER AT CODEXEN**
+**ANDROID & FULL-STACK ENGINEER **
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF¢er=true&vCenter=true&width=520&lines=Building+Android+apps+with+Kotlin;Firebase+%2B+Firestore+backend+dev;Full-stack+web+with+React+%26+Node.js;Currently+building+JobMatrix" alt="Typing SVG" />
+ 
+![Focus](https://img.shields.io/badge/SPECIALIZATION-KOTLIN_%26_FULL--STACK-1F6FEB?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=161B22)
+ 
+![Availability](https://img.shields.io/badge/STATUS-OPEN_FOR_PROJECTS-238636?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=161B22)
 
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/prasham-makwana-06b050383"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
  
