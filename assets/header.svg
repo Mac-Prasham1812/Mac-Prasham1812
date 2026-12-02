@@ -7,18 +7,18 @@
       0%, 100% { opacity: 1; }
       50% { opacity: 0.25; }
     }
-    @keyframes scan {
-      0% { transform: translateX(-850px); }
-      100% { transform: translateX(850px); }
+    @keyframes barGlow {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.3; }
     }
     .pulse-dot { animation: pulse 2s infinite ease-in-out; }
-    .scan-line { animation: scan 6s infinite linear; }
+    .glow-bar { animation: barGlow 3.5s infinite ease-in-out; }
   </style>
 
   <rect width="850" height="210" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
 
-  <rect x="0" y="0" width="850" height="2" fill="#FF5722" class="scan-line"/>
-  <rect x="0" y="208" width="850" height="2" fill="#FF5722"/>
+  <rect x="120" y="0" width="610" height="2" fill="#FF5722" class="glow-bar"/>
+  <rect x="120" y="208" width="610" height="2" fill="#FF5722" class="glow-bar"/>
 
   <path d="M 24 44 L 24 24 L 44 24" stroke="#FF5722" stroke-width="2" fill="none"/>
   <path d="M 826 44 L 826 24 L 806 24" stroke="#FF5722" stroke-width="2" fill="none"/>
