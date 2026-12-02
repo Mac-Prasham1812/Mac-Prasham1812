@@ -1,62 +1,47 @@
 <div align="center">
 
-<br/>
-
-# PRASHAM MAKWANA
-**ANDROID & FULL-STACK ENGINEER **
-
-<br/>
-
- 
-![Focus](https://img.shields.io/badge/SPECIALIZATION-KOTLIN_%26_FULL--STACK-1F6FEB?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=161B22)
- 
-![Availability](https://img.shields.io/badge/STATUS-OPEN_FOR_PROJECTS-238636?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=161B22)
+<img src="https://raw.githubusercontent.com/Mac-Prasham1812/Mac-Prasham1812/main/assets/header.svg" width="100%" alt="Prasham Makwana - CodeXen"/>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/prasham-makwana-06b050383"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/prasham-makwana-06b050383"><img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=FF7043" alt="LinkedIn"/></a>
  
-<a href="mailto:makwanaprasham547@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:makwanaprasham547@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=FF7043" alt="Email"/></a>
  
-<a href="https://github.com/Mac-Prasham1812"><img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/Mac-Prasham1812"><img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=FF7043" alt="GitHub"/></a>
  
-<img src="https://komarev.com/ghpvc/?username=Mac-Prasham1812&label=VIEWS&color=1F6FEB&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Mac-Prasham1812&label=PROFILE+VIEWS&color=FF5722&labelColor=161B22&style=for-the-badge" alt="Profile Views"/>
 
 <br/><br/>
 
-<kbd>Native Android</kbd>   <kbd>Jetpack Compose</kbd>   <kbd>MERN & React</kbd>   <kbd>Firebase Cloud</kbd>   <kbd>Real-Device QA</kbd>
-
-<br/>
+<img src="https://raw.githubusercontent.com/Mac-Prasham1812/Mac-Prasham1812/main/assets/terminal.svg" width="100%" alt="CodeXen Terminal"/>
 
 </div>
 
 ---
 
-### `01 // PROFILE`
+### `01 // ENGINEERING FOCUS`
 
-```kotlin
-object PrashamMakwana {
-    const val BRAND    = "CodeXen"
-    const val ROLE     = "Android & Full-Stack Software Engineer"
-    const val LOCATION = "India  |  Available for Global Remote Work"
-
-    val focusAreas = listOf(
-        "Native Android Applications (Kotlin, Java, Jetpack Compose)",
-        "Full-Stack Web Platforms (React, Node.js, MERN)",
-        "Cloud Architecture & Real-Device QA Testing"
-    )
-
-    val activeBuilds = listOf("JobMatrix", "ScreenWord Alert", "Video Downloader")
-}
-```
-
-- **Mobile Engineering:** Architecting responsive, battery-efficient Android applications using Kotlin, Jetpack Compose, XML, and system-level Accessibility APIs.
-- **Full-Stack Systems:** Building scalable web portals and RESTful APIs powered by React, Node.js, Firebase, and Cloud Firestore.
-- **Quality & Deployment:** End-to-end production deployment on cloud infrastructure backed by real-device user acceptance testing.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>Native Android</h4>
+      <p>Architecting high-performance mobile applications using <b>Kotlin</b>, <b>Jetpack Compose</b>, XML, and system-level <b>AccessibilityService</b> APIs with real-device QA.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Full-Stack Web</h4>
+      <p>Building responsive administrative dashboards and scalable web platforms with <b>React</b>, <b>Node.js</b>, <b>MERN</b>, and <b>Material UI</b>.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Cloud & Backend</h4>
+      <p>Designing real-time data pipelines, authentication flows, and serverless backends powered by <b>Firebase</b>, <b>Cloud Firestore</b>, and REST APIs.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### `02 // CORE STACK`
+### `02 // TECHNICAL ARSENAL`
 
 | Domain | Technologies |
 | :--- | :--- |
@@ -67,20 +52,20 @@ object PrashamMakwana {
 
 ---
 
-### `03 // FEATURED WORK`
+### `03 // FEATURED SYSTEMS`
 
 | Project | Architecture & Scope | Stack | Stage |
 | :--- | :--- | :--- | :--- |
-| **[JobMatrix](https://github.com/Mac-Prasham1812)** | Multi-role recruitment platform pairing a native Android client with a React web admin portal | `Kotlin` `React` `Firestore` | `ACTIVE DEV` |
+| **[JobMatrix](https://github.com/Mac-Prasham1812)** | Multi-role recruitment ecosystem pairing a native Kotlin Android client with a React web admin portal | `Kotlin` `React` `Firestore` | `ACTIVE DEV` |
 | **[ScreenWord Alert](https://github.com/Mac-Prasham1812)** | Offline real-time keyword detection engine utilizing Android's AccessibilityService API | `Kotlin` `AccessibilityService` | `PRODUCTION` |
 | **[Video Downloader](https://github.com/Mac-Prasham1812)** | Android media extraction client engineered with custom WebView JavaScript injection | `Kotlin` `XML` `JS Injection` | `ACTIVE DEV` |
 
 ---
 
-### `04 // LIVE METRICS & ACTIVITY`
+### `04 // LIVE CONTRIBUTION TELEMETRY`
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mac-Prasham1812&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E&border_radius=8" height="155" alt="GitHub Contribution Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=Mac-Prasham1812&background=0D1117&border=30363D&stroke=30363D&ring=FF5722&fire=FF7043&currStreakLabel=FF7043&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E&border_radius=8" height="155" alt="GitHub Contribution Streak"/>
 </div>
 
 <br/>
@@ -97,6 +82,6 @@ object PrashamMakwana {
 
 <div align="center">
 
-<sub>**BUILD SOMETHING TOGETHER  ·  BUILD BEST**</sub>
+<sub><b>BUILD SOMETHING TOGETHER  ·  BUILD BEST</b></sub>
 
 </div>
