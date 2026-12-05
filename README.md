@@ -82,6 +82,6 @@
 
 <div align="center">
 
-<sub><b>BUILD SOMETHING TOGETHER  ·  BUILD BEST</b></sub>
+<sub><b>BUILD BEST</b></sub>
 
 </div>
