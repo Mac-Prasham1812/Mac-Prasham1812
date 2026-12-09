@@ -82,6 +82,6 @@
 
 <div align="center">
 
-<sub><b>BUILD BEST</b></sub>
+<sub><b>BUILD BEST . BUILD WITH QUALITY</b></sub>
 
 </div>
